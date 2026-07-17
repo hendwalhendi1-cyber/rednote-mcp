@@ -1,0 +1,143 @@
+/* ============================================================
+   DREAMODA DESIGN TOKENS
+   Pearl-lilac soft-luxury system · 8px rhythm · 1.25 type scale
+   Source of truth extracted from the Dreamoda landing page.
+   ============================================================ */
+
+:root {
+  /* ---------- color · core palette ---------- */
+  --pearl: #FBF7FB;            /* page background */
+  --pearl-deep: #F4ECF6;       /* dividers, subtle fills */
+  --ink: #1A1235;              /* primary text */
+  --ink-70: rgba(26, 18, 53, 0.72);  /* secondary text */
+  --ink-50: rgba(26, 18, 53, 0.52);  /* tertiary / captions */
+  --lilac: #C77DD6;            /* brand mid accent */
+  --rose: #E8A0C0;             /* brand warm accent */
+  --blush: #F4B8C4;            /* highlight on dark surfaces */
+  --purple: #8B5CF6;           /* brand primary / interactive */
+  --gold: #C9A24B;             /* premium / "Dream Space" accent */
+  --white: #FFFFFF;
+
+  /* ---------- color · dark surface (proof card) ---------- */
+  --night-1: #231640;
+  --night-2: #3A2160;
+  --night-3: #4B2A6E;
+  --on-night: #F4ECF6;
+  --on-night-muted: rgba(244, 236, 246, 0.62);
+
+  /* ---------- color · supporting ---------- */
+  --mauve: #9B6BAA;            /* tag text on pearl */
+  --gold-tint-1: #FBF3E4;      /* gold icon-well gradient start */
+  --gold-tint-2: #F6E7C8;      /* gold icon-well gradient end */
+  --lilac-tint-1: #F8EDF6;     /* icon-well gradient start */
+  --lilac-tint-2: #F1E3F4;     /* icon-well gradient end */
+
+  /* ---------- gradients ---------- */
+  --grad: linear-gradient(100deg, var(--purple) 0%, var(--lilac) 45%, var(--rose) 100%);
+  --grad-logo: linear-gradient(140deg, var(--rose), var(--lilac));
+  --grad-night: linear-gradient(160deg, var(--night-1), var(--night-2) 60%, var(--night-3));
+  --grad-icon-well: linear-gradient(140deg, var(--lilac-tint-1), var(--lilac-tint-2));
+  --grad-gold-well: linear-gradient(140deg, var(--gold-tint-1), var(--gold-tint-2));
+  --grad-text-on-night: linear-gradient(95deg, var(--blush), var(--rose), var(--lilac));
+
+  /* ---------- borders / hairlines ---------- */
+  --line-faint: rgba(139, 92, 246, 0.08);   /* header/footer hairline */
+  --line-soft: rgba(139, 92, 246, 0.07);    /* card border */
+  --line-accent: rgba(199, 125, 214, 0.25); /* pill / chip border */
+  --line-accent-strong: rgba(199, 125, 214, 0.30);
+
+  /* ---------- elevation ---------- */
+  --shadow-soft: 0 8px 32px rgba(139, 92, 246, 0.09);
+  --shadow-card: 0 6px 24px rgba(139, 92, 246, 0.07);
+  --shadow-night: 0 16px 40px rgba(35, 22, 64, 0.35);
+  --shadow-cta: 0 12px 30px rgba(199, 125, 214, 0.42);
+  --shadow-step-active: 0 8px 22px rgba(199, 125, 214, 0.40);
+  --shadow-pill: 0 10px 26px rgba(139, 92, 246, 0.20);
+  --shadow-bubble: 0 10px 32px rgba(199, 125, 214, 0.20);
+
+  /* ---------- radius ---------- */
+  --r-card: 22px;
+  --r-chip: 16px;
+  --r-bubble: 18px;
+  --r-logo: 14px;
+  --r-icon-well: 13px;
+  --r-icon-well-sm: 12px;
+  --r-pill: 999px;
+
+  /* ---------- spacing · 8px rhythm ---------- */
+  --pad: 20px;          /* shell horizontal padding */
+  --pad-wide: 28px;     /* shell padding ≥480px */
+  --gap-zone: 64px;     /* vertical rhythm between zones */
+  --gap-card: 24px;     /* card inner padding */
+  --gap-row: 18px;      /* rows inside cards */
+  --gap-step: 16px;     /* step icon → body */
+
+  /* ---------- layout ---------- */
+  --shell-max: 480px;
+  --header-h: 60px;
+  --tap-min: 44px;      /* minimum touch target */
+  --cta-h: 58px;
+  --cta-h-sticky: 52px;
+
+  /* ---------- typography ---------- */
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Outfit', system-ui, sans-serif;
+
+  /* 1.25 modular scale (base 16px) */
+  --fs-2xs: 11px;       /* step numerals */
+  --fs-xs: 11.5px;      /* eyebrows, zone labels */
+  --fs-sm: 13.5px;      /* tags, trust strip */
+  --fs-body-sm: 14.5px; /* card descriptions */
+  --fs-body: 16px;      /* base */
+  --fs-body-lg: 16.5px; /* ledes */
+  --fs-lead: 17px;      /* hero subline, primary CTA */
+  --fs-h4: 19px;        /* step titles */
+  --fs-h3: 22px;        /* punch lines */
+  --fs-h3-lg: 25px;     /* card headings */
+  --fs-h2: 32px;        /* zone headings */
+  --fs-h1: clamp(38px, 10.5vw, 56px);
+
+  --lh-tight: 1.06;     /* h1 */
+  --lh-heading: 1.15;   /* h2 */
+  --lh-punch: 1.3;
+  --lh-body: 1.6;
+
+  --ls-logo: 0.32em;
+  --ls-eyebrow: 0.22em;
+  --ls-step-num: 0.16em;
+  --ls-cta: 0.04em;
+
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* ---------- motion ---------- */
+  --ease-out-soft: cubic-bezier(0.22, 0.9, 0.3, 1);
+  --dur-press: 0.18s;       /* button press feedback */
+  --dur-slide: 0.32s;       /* sticky bar in/out */
+  --dur-reveal: 0.6s;       /* scroll reveal */
+  --dur-cue: 2.2s;          /* scroll cue bounce */
+  --dur-float: 3.2s;        /* floating guide / bubbles (stagger +0.2–0.6s) */
+  --dur-glow: 4s;           /* portal glow pulse */
+  --dur-twinkle: 4.2s;      /* ambient sparkles */
+  --reveal-shift: 22px;     /* reveal translateY distance */
+
+  /* ---------- glass / blur ---------- */
+  --blur-header: 14px;
+  --blur-sticky: 16px;
+  --blur-chip: 10px;
+  --glass-header: rgba(251, 247, 251, 0.78);
+  --glass-sticky: rgba(251, 247, 251, 0.85);
+  --glass-chip: rgba(255, 255, 255, 0.90);
+}
+
+/* Honor reduced-motion globally: all decorative animation is opt-out. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-press: 0s;
+    --dur-slide: 0s;
+    --dur-reveal: 0s;
+  }
+}
